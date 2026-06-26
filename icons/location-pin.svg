@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Location pin</title>
+  <path
+    d="M64 8C41.9 8 24 25.9 24 48c0 30.7 40 72 40 72s40-41.3 40-72C104 25.9 86.1 8 64 8Z"
+    fill="#E53935"
+    stroke="#8E1F1B"
+    stroke-linejoin="round"
+    stroke-width="6"
+  />
+  <circle cx="64" cy="48" r="15" fill="#FFFFFF" />
+</svg>

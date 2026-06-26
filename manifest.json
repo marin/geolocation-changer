@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Search Location Switcher",
+  "version": "0.1.0",
+  "description": "Override Google Search location and language headers for localized SERP testing.",
+  "permissions": [
+    "contextMenus",
+    "cookies",
+    "declarativeNetRequestWithHostAccess",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.google.com/*",
+    "https://maps.google.com/*",
+    "https://photon.komoot.io/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icons/location-pin-16.png",
+    "32": "icons/location-pin-32.png",
+    "48": "icons/location-pin-48.png",
+    "128": "icons/location-pin-128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/location-pin-16.png",
+      "32": "icons/location-pin-32.png",
+      "48": "icons/location-pin-48.png",
+      "128": "icons/location-pin-128.png"
+    },
+    "default_popup": "src/popup/popup.html",
+    "default_title": "Search Location Switcher"
+  },
+  "options_page": "src/options/options.html"
+}

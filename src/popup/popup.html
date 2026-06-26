@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Location Switcher</title>
+    <link rel="stylesheet" href="./popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="hero">
+        <p class="eyebrow">Google Search override</p>
+        <h1>Search Location Switcher</h1>
+        <p class="caption">
+          Changes Google Search requests on <code>www.google.com</code>. This does not change
+          your IP address or your system GPS.
+        </p>
+      </header>
+
+      <section class="panel">
+        <label class="stack">
+          <span>Find a place</span>
+          <div class="search-row">
+            <input id="search-query" type="text" placeholder="Brooklyn, New York">
+            <button id="search-button" type="button">Search</button>
+          </div>
+        </label>
+        <div id="search-results" class="results" hidden></div>
+      </section>
+
+      <section class="panel form-grid">
+        <label class="stack">
+          <span>Label</span>
+          <input id="label" type="text" placeholder="Brooklyn, New York, USA">
+        </label>
+
+        <label class="stack">
+          <span>Latitude</span>
+          <input id="latitude" type="number" step="any" placeholder="40.6782">
+        </label>
+
+        <label class="stack">
+          <span>Longitude</span>
+          <input id="longitude" type="number" step="any" placeholder="-73.9442">
+        </label>
+
+        <div class="two-col">
+          <label class="stack">
+            <span>hl</span>
+            <input id="hl" type="text" placeholder="en">
+          </label>
+
+          <label class="stack">
+            <span>gl</span>
+            <input id="gl" type="text" placeholder="US">
+          </label>
+        </div>
+
+        <label class="toggle">
+          <input id="enabled" type="checkbox">
+          <span>Enable fake location</span>
+        </label>
+
+        <div class="button-row">
+          <button id="save-button" type="button">Save current location</button>
+          <button id="disable-button" type="button" class="ghost">Disable</button>
+        </div>
+
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+
+      <section class="panel">
+        <div class="section-title-row">
+          <h2>Saved locations</h2>
+          <button id="open-options" type="button" class="ghost small">Options</button>
+        </div>
+        <div id="saved-locations" class="saved-list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>

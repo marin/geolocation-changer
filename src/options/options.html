@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Location Switcher Options</title>
+    <link rel="stylesheet" href="./options.css">
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">Options</p>
+        <h1>Search Location Switcher</h1>
+        <p>
+          Fine-tune how many saved places show in the extension menu and clean up your saved
+          locations.
+        </p>
+      </section>
+
+      <section class="panel settings-grid">
+        <label class="stack">
+          <span>Recent places shown in the action menu</span>
+          <input id="recent-places-limit" type="number" min="1" max="20">
+        </label>
+
+        <label class="stack">
+          <span>Maximum saved places to keep</span>
+          <input id="saved-places-limit" type="number" min="1" max="100">
+        </label>
+
+        <div class="button-row">
+          <button id="save-options" type="button">Save options</button>
+          <button id="clear-saved" type="button" class="ghost">Clear saved places</button>
+        </div>
+
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+
+      <section class="panel">
+        <h2>Saved locations</h2>
+        <div id="saved-locations" class="saved-list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./options.js"></script>
+  </body>
+</html>
